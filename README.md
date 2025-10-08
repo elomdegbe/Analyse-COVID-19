@@ -54,4 +54,20 @@
   
 ### [Accéder à l’application en ligne](https://matthiasdegbe.shinyapps.io/shinyapp_groupe_8_gee/)
   </p>
+
+  <p align="center">
+Diagramme du modèle : <br/>
+<img src="https://github.com/elomdegbe/Analyse-COVID-19/blob/main/diagramme%20modele%20sir.png" height="50%" width="50%" alt="Disk Sanitization Steps"/>
+<br />
+
+<p align="center">
+équations différentielles : <br/>
+<img src="https://github.com/elomdegbe/Analyse-COVID-19/blob/main/equation%20diff.png" height="50%" width="50%" alt="Disk Sanitization Steps"/>
+<br />
+
+<p align="center">
+Résultat : <br/>
+<img src="https://github.com/elomdegbe/Analyse-COVID-19/blob/main/courbe%20compartiments.png" height="50%" width="50%" alt="Disk Sanitization Steps"/>
+<br />
+  
 </section>
